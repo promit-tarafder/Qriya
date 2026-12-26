@@ -1,0 +1,77 @@
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =====================================
+# Environment variables and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Testing and coverage
+# =====================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =====================================
+# Linting and type checking
+# =====================================
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# =====================================
+# Database
+# =====================================
+*.db
+*.sqlite
+*.sqlite3
+
+# =====================================
+# Logs
+# =====================================
+*.log
+logs/
+
+# =====================================
+# IDE and editors
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# OS files
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# Documentation/build tools
+# =====================================
+.site/
